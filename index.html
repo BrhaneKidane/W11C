@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Your Pokémon</title>
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <script src="js/app.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="index">
+    <h1>Choose Your Pokémon</h1>
+    <div class="mainSection">
+        <div onclick="choosePokemon('pikachu')" class="playerSection">
+            <p>Pikachu</p>
+            <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/025.png" alt="Pikachu"
+                width="100px">    
+        </div>
+        <div onclick="choosePokemon('charmander')" class="playerSection">
+            <p>Charmander</p>
+            <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/004.png"
+                alt="Charmander" width="100px">
+            
+        </div>
+        <div onclick="choosePokemon('bulbasaur')" class="playerSection">
+            <p>Bulbasaur</p>
+            <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/001.png"
+                alt="Bulbasaur" width="100px">
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+*{
+    margin: 0px;
+    top:0px;
+    bottom:0px;
+    box-sizing: border-box;
+}
+
+body.index{
+    background-image: url('/images/background.gif');
+}
+
+body.battle{
+    background-color: aquamarine;
+}
+
+body > h1{
+    text-align: center;
+}
+
+#user p, #computer p{
+    font-size: 2rem;
+}
+.mainSection{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+
+}
+
+.playerSection{
+    border: 10px solid blueviolet;
+    border-radius: 10px;
+    margin: 20px;
+    /* background-color: red; */
+    background-color: aqua;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+.battle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+}
+
+#user,#computer{
+    border: 10px solid blueviolet;
+    border-radius: 10px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#2456;
+}
+
+.btnAttack{
+     font: 1.5em sans-serif;
+     color: red;
+     background-color: bisque;
+     padding:10px;
+     margin: 15px;
+     border-radius: 10px;
+     cursor:pointer;
+}
+
+#user p, #computer p{
+    background-color: bisque;
+     padding:10px;
+     margin: 15px;
+     border-radius: 10px;
+     border: 2px solid;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battle Arena</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="battle">
+    <h1>Pokémon Battle!</h1>
+    <div id="user">
+        <h2 id="userPokemon"></h2>
+        <img id="userImage" src="" alt="Your Pokemon" width="130px" height="130px">
+        <p>Health: <span id="userHealth"></span></p>
+        <button class="btnAttack" onclick="attack()">Attack !</button>
+    </div>
+
+    <div id="computer">
+        <h2 id="compPokemon"></h2>
+        <img id="compImage" src="" alt="Computer Pokemon" width="130px" height="130px">
+        <p>Health: <span id="compHealth"></span></p>
+        <button class="btnAttack" onclick="attack()">Attack !</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
